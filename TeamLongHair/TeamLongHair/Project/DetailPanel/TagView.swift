@@ -36,7 +36,7 @@ struct TagView: View {
                         .frame(width: 66)
                         .padding(.horizontal, 9)
                         .padding(.vertical, 3)
-                        .background(RoundedRectangle(cornerRadius: 7).fill(.gray050))
+                        .background(RoundedRectangle(cornerRadius: 7).fill(.bgSecondary))
                         .focused($inputFocused)
                         .onSubmit { commit() }
                         .onExitCommand { cancel() }
@@ -83,7 +83,7 @@ struct TagView: View {
         }
         .padding(.horizontal, 9)
         .padding(.vertical, 3)
-        .background(RoundedRectangle(cornerRadius: 7).fill(.gray050))
+        .background(RoundedRectangle(cornerRadius: 7).fill(.bgSecondary))
     }
 
     /// 입력을 확정한다. 비었거나 중복이면 그냥 닫는다.
