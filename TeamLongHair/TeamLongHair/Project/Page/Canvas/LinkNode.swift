@@ -82,7 +82,7 @@ struct LinkNode: View {
         .clipShape(UnevenRoundedRectangle(topLeadingRadius: 9 * s, topTrailingRadius: 9 * s))
         .padding(.top, 5 * s)
         .padding(.horizontal, 6 * s)
-        .background(.gray050)
+        .background(.bgSecondary)
     }
 
     // MARK: - 주소창 (도메인)
@@ -100,7 +100,7 @@ struct LinkNode: View {
         }
         .padding(.horizontal, 8 * s)
         .padding(.vertical, 4 * s)
-        .background(RoundedRectangle(cornerRadius: 6 * s).fill(.gray050))
+        .background(RoundedRectangle(cornerRadius: 6 * s).fill(.bgSecondary))
         .padding(.horizontal, 10 * s)
         .padding(.top, 5 * s)
     }
@@ -146,7 +146,7 @@ struct LinkNode: View {
             .foregroundStyle(.lbTertiary)
             .padding(.horizontal, 7 * s)
             .padding(.vertical, 2 * s)
-            .background(RoundedRectangle(cornerRadius: 5 * s).fill(.gray050))
+            .background(RoundedRectangle(cornerRadius: 5 * s).fill(.bgSecondary))
     }
 }
 
